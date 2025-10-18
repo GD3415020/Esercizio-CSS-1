@@ -1,0 +1,29 @@
+/* font e colore e background-image per la barra di navigazione */
+nav{
+  font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+  color: (255, 0, 255);
+  background-image: linear-gradient(rgba(255,255,255,0.8),rgba(255,255,255,0.8)), url(./media/imgpc.jpg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: left;
+}
+
+/* font, colore e sfondo per l'intestazione */
+.titolo{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  color: rgb(255, 0, 0);
+  background: linear-gradient(rgba(0, 255, 0, 0.3), rgba(255, 255, 0, 0.3));
+  width: 20%;
+}
+
+.titolo:hover{
+    color:darkorange
+}
