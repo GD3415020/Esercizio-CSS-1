@@ -1,14 +1,23 @@
-/* font e colore e background-image per la barra di navigazione */
+/* font e background-image per la barra di navigazione */
 nav{
   font-family: "BBH Sans Bogle", sans-serif;
   font-weight: 400;
   font-style: normal;
   font-size: 24px;
-  color: (255, 0, 255);
   background-image: linear-gradient(rgba(255,255,255,0.8),rgba(255,255,255,0.8)), url(./media/imgpc.jpg);
   background-size: contain;
-  background-repeat: no-repeat;
+  background-repeat: repeat;
   background-position: left;
+}
+
+nav>ul li{
+  display: inline;
+  margin-right: 20px;
+}
+
+/* colore uguale per tutte le voci della navbar */
+nav> ul li a{
+  color: rgb(255, 0, 255);
 }
 
 /* font, colore e sfondo per l'intestazione */
@@ -21,9 +30,22 @@ nav{
     "wdth" 100;
   color: rgb(255, 0, 0);
   background: linear-gradient(rgba(0, 255, 0, 0.3), rgba(255, 255, 0, 0.3));
-  width: 20%;
+  text-align: center;
 }
 
 .titolo:hover{
     color:darkorange
+}
+
+section> article a img{
+  height: 200px;
+}
+
+.argument{
+  display: flex;
+  margin-bottom: 50px;
+}
+
+.alternative{
+  margin-bottom: 50px;
 }
